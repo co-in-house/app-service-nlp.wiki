@@ -7,6 +7,7 @@ heroku deploy手順 [参考](https://qiita.com/redpanda/items/a056daea48b545250c
 $ heroku login
 $ heroku create
 $ heroku stack:set heroku-18
+$ heroku config:set WEB_CONCURRENCY=1 # 経緯: https://qiita.com/yo-iida/items/20e86e913000f6d080ca
 $ git push heroku master
 $ heroku apps:rename app-service-nlp
 $ git remote rm heroku
