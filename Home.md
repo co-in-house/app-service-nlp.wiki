@@ -12,6 +12,8 @@ $ git push heroku master
 $ heroku apps:rename app-service-nlp
 $ git remote rm heroku
 $  heroku git:remote -a app-service-nlp
+
+$ curl -X POST -H "Content-Type: application/json" --data '{"word1": "勉強", "word2": "学習"}' https://app-service-nlp.herokuapp.com/word_similarity 
 ```
 https://devcenter.heroku.com/articles/renaming-apps#updating-git-remotes
 
